@@ -1,0 +1,11 @@
+# GitHub にのせないファイル（パソコンには残る）
+# Claude Code 用の設定・書類
+.claude/
+CLAUDE.md
+要件定義書.md
+
+# 開発用の道具
+tools/
+
+# 1ファイル版（tools/build.py で作り直せる。控えは Gドライブ）
+dobutsu-kart.html
